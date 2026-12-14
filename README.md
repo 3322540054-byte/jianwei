@@ -6,6 +6,16 @@ An AI-assisted investment research and decision management workbench for financi
 
 这里收录公开刊物选集。每期内容反映当时的资料和判断，供研究交流，不构成投资建议。
 
+## 见微工作台 v0.1 · Windows
+
+[下载 Windows 版 ZIP](https://github.com/3322540054-byte/jianwei/raw/refs/heads/main/workbench/见微工作台_v0.1_Windows.zip)
+
+在本地浏览刊物、查看本周日程、导入和复盘交易记录。演示数据为虚构示例，程序不连接券商。
+
+1. 安装 64 位 Python 3.11 或 3.12，完整解压 ZIP。
+2. 双击 `一键安装.bat` 安装依赖，首次安装通常需要联网。
+3. 双击 `启动演示.bat` 体验示例。使用自己的资料时，双击 `启动见微.bat`，按提示选择资料目录。详见包内的 `使用说明.md`。
+
 ## 最新刊物
 
 - [12 月 14 日晚报 · 指数几乎没动，两市成交少了 2247 亿元](daily/2026-12-14.pdf)
