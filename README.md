@@ -6,6 +6,14 @@ An AI-assisted investment research and decision management workbench for financi
 
 这里收录公开刊物选集。每期内容反映当时的资料和判断，供研究交流，不构成投资建议。
 
+## 见微 3.0 · Android
+
+[下载 Android 安装包（APK，3.79 MiB）](https://github.com/3322540054-byte/jianwei/raw/refs/heads/main/android/见微_3.0.apk) · Android 7.0 及以上
+
+在「今日」查看提醒，在「系统」检查下单条件，在「复盘」记录交易。用「训练」里的历史行情练习模拟交易，训练成绩单独保存，不计入复盘统计。
+
+首次打开时显示示例数据。开始记录自己的交易前，可在「设置」中选择「清空，从零开始」。此操作也会删除已录入的交易和违规记录。
+
 ## 见微工作台 v0.1 · Windows
 
 [下载 Windows 版 ZIP](https://github.com/3322540054-byte/jianwei/raw/refs/heads/main/workbench/见微工作台_v0.1_Windows.zip)
